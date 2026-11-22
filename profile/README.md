@@ -29,16 +29,22 @@
 
 <p align="center">
   <a href="https://lets-do.ch/wiki/furniture/">Furniture</a> ·
+  <a href="https://lets-do.ch/wiki/harvestfall/">Harvestfall</a> ·
   <a href="https://lets-do.ch/wiki/hearth-and-timber/">Hearth &amp; Timber</a> ·
-  <a href="https://lets-do.ch/wiki/herbalbrews/">HerbalBrews</a> ·
-  <a href="https://lets-do.ch/wiki/lilis-lucky-lures/">Lili's Lucky Lures</a>
+  <a href="https://lets-do.ch/wiki/herbalbrews/">HerbalBrews</a>
 </p>
 
 <p align="center">
+  <a href="https://lets-do.ch/wiki/lilis-lucky-lures/">Lili's Lucky Lures</a> ·
   <a href="https://lets-do.ch/wiki/lilis-pottery/">Lili's Pottery</a> ·
   <a href="https://lets-do.ch/wiki/meadow/">Meadow</a> ·
+  <a href="https://lets-do.ch/wiki/smoker/">Smoker</a>
+</p>
+
+<p align="center">
   <a href="https://lets-do.ch/wiki/vinery/">Vinery</a> ·
-  <a href="https://lets-do.ch/wiki/wildernature/">WilderNature</a>
+  <a href="https://lets-do.ch/wiki/wildernature/">WilderNature</a> ·
+  <a href="https://lets-do.ch/wiki/wokandbowl/">Wok &amp; Bowl</a>
 </p>
 
 <br>
