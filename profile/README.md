@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://github.com/Let-s-Do-Collection/Let-s-Do-Collection/blob/main/LOGO.png?raw=true" height="200" />
+  <img src="https://lets-do.ch/assets/mod-logos/the_lets_do_collection.webp?raw=true" height="300" />
 </p>
-
 <br>
 
 <p align="center">
