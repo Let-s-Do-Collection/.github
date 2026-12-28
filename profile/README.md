@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://lets-do.ch/assets/mod-logos/the_lets_do_collection.webp?raw=true" height="300" />
+  <img src="https://lets-do.ch/assets/mod-logos/the_lets_do_collection.webp?raw=true?v=3" height="300" />
 </p>
 <br>
 
